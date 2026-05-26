@@ -1,0 +1,11 @@
+{
+  "name": "@bakalarka/utils",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/helpers.js",
+  "types": "./dist/helpers.d.ts",
+  "exports": {
+    ".": "./dist/helpers.js",
+    "./logger": "./dist/logWrapper.js"
+  }
+}

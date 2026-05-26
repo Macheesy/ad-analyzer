@@ -1,0 +1,329 @@
+{
+    "placements": [
+        {
+            "auctionId": "0fb741cc-1db6-4302-b12b-c45fbd2410ec",
+            "region": "infopane",
+            "index": 3,
+            "providerId": "bing",
+            "subProviderId": "naexchange",
+            "adType": "Auction",
+            "locale": "cs-cz",
+            "moduleTag": "bingsponcon",
+            "visibilityUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=dc04e58e-89a3-433e-b246-0c7d55e135cb&bdc=qo&bidId=17&bidderId=4&cmExpId=RSV&impId=1&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3D4b42010cbec24495b07f8726ac9cc5c5%26tids%3D17%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-3&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3"
+            ],
+            "adServedUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=dc04e58e-89a3-433e-b246-0c7d55e135cb&bdc=qo&bidId=17&bidderId=4&cmExpId=RSV&impId=1&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_17-1%3F%26RG%3D4b42010cbec24495b07f8726ac9cc5c5%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-3&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3"
+            ],
+            "jsTrackerUrls": [],
+            "beaconStatusUrl": "https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3",
+            "beaconsSupportHttpPOST": false,
+            "creativeIdList": [
+                "10224397536478886161"
+            ],
+            "items": [
+                {
+                    "url": "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=dc04e58e-89a3-433e-b246-0c7d55e135cb&bdc=qo&bidId=17&bidderId=4&cmExpId=RSV&impId=1&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De8GFpFFQBbN8EQkXIsnPLrOTVUCUzjT8fcZ4nTQVL0avSsM5URgazgtAxaA8outFv_DUE69rFWF2s1hIpo1W_NaWIze1nkdgYUTlvz2jVGcRcxGpoRTSitGUBkn5goRhV4_EVbZ__c8jHhMeKiyALV9_kDaC3wmzQ982Hv4Jf8THTkheE6FrnL9bJNmj4N_9iptt_L8koX3IwUU0erTHINkkQBcuk%26u%3DaHR0cHMlM2ElMmYlMmZ3d3cudGhvbWFubi5kZSUyZmN6JTJmbmV1cmFsX2RzcF9xdWFkX2NvcnRleF9wb3dlcl9zdXBwbHkuaHRtJTNmZ2xwJTNkMSUyNm1zY2xraWQlM2RhYjY4MDg3NDc3NzYxYWU0MDU1ODYxZWMyNmMzYWZmMCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNob3BwaW5nX0NaJTI2dXRtX3Rlcm0lM2Q0NTc1NzU1MTA3ODg3Mzk5JTI2dXRtX2NvbnRlbnQlM2RhbGwlMjUyMHByb2R1Y3Rz%26rlid%3Dab68087477761ae4055861ec26c3aff0&rtype=targetURL&tagId=mobilefeed-infopane-3&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                    "title": "Neural DSP Quad Cortex Power Supply",
+                    "description": "",
+                    "sourceName": "thomann.cz",
+                    "clickUrls": [
+                        "https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3"
+                    ],
+                    "adChoicesUrl": "https://account.microsoft.com/privacy/ad-settings",
+                    "adSelectionReason": "{\"advertisingPlatform\":{\"idType\":\"IAB_GVL_ID\",\"id\":1,\"name\":\"Microsoft\"},\"targetingCategory\":{\"geoLocation\":\"NOT_USED\",\"remarketing\":\"REMARKETING_WEBSITE_VISIT\",\"userCharacteristics\":[],\"userInterests\":false,\"context\":false,\"device\":false,\"lookalike\":\"NOT_USED\",\"other\":false},\"ads\":[{\"id\":\"extcontentsponcon_mobilefeed_infopane_3\",\"advertiserDomain\":\"www.thomann.de\",\"advertiserName\":\"\",\"type\":\"NATIVE\"}]}",
+                    "adSelectionCriteria": "{\"adDomain\":\"www.thomann.de\",\"adSelectionReasons\":[5],\"adSelectionReasonStrings\":[\"Předchozí vyhledávání a navštívené stránky\"],\"advertiserLibraryUrl\":\"https://adlibrary.ads.microsoft.com/advertiser/136017411\",\"advertiserLocationCountry\":\"DE\",\"advertiserName\":\"Thomann GmbH\",\"billedAdvertiserName\":\"Thomann GmbH\",\"verificationStatus\":1}",
+                    "adScenarioType": "RetailAd",
+                    "imageUrl": "https://www.bing.com/th?id=OPEC.6%2bOh4s8BjUTUaQ474C474&o=5&pid=21.1&ustim=1&dynsize=1&w=452&h=237&qlt=90",
+                    "imageWidth": 452,
+                    "imageHeight": 237,
+                    "originalImageWidth": 369,
+                    "originalImageHeight": 319,
+                    "images": [
+                        {
+                            "url": "https://www.bing.com/th?id=OPEC.6%2bOh4s8BjUTUaQ474C474&o=5&pid=21.1&ustim=1&dynsize=1&w=452&h=237&qlt=90",
+                            "alt": "Image for Neural DSP Quad Cortex Power Supply",
+                            "ext": {
+                                "originalImageWidth": 369,
+                                "originalImageHeight": 319,
+                                "layoutColor": "D3D4D3"
+                            }
+                        }
+                    ],
+                    "createId": "U2hvcHBpbmdBZCMxNDA4NDMyOTE3ODYyOTYy",
+                    "fpCreateId": 10224397536478886000,
+                    "uniqueId": "msnaf61c0690c9742cea6dc",
+                    "assets": [
+                        {
+                            "id": 1,
+                            "required": 1,
+                            "title": {
+                                "text": "Neural DSP Quad Cortex Power Supply",
+                                "len": 35
+                            }
+                        },
+                        {
+                            "id": 2,
+                            "required": 1,
+                            "img": {
+                                "type": 3,
+                                "url": "https://www.bing.com/th?id=OPEC.6%2bOh4s8BjUTUaQ474C474&o=5&pid=21.1&ustim=1&dynsize=1&w=452&h=237&qlt=90",
+                                "w": 452,
+                                "h": 237,
+                                "ext": {}
+                            }
+                        },
+                        {
+                            "id": 3,
+                            "required": 1,
+                            "data": {
+                                "type": 1,
+                                "len": 10,
+                                "value": "thomann.cz"
+                            }
+                        },
+                        {
+                            "data": {
+                                "type": 6,
+                                "len": 9,
+                                "value": "729,00 Kč"
+                            }
+                        }
+                    ],
+                    "noAdLabel": false,
+                    "clickBeacons": "{\"tcb\":[\"https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3\"]}"
+                }
+            ],
+            "privacyUrl": "https://account.microsoft.com/privacy/ad-settings",
+            "originalRegion": "infopane",
+            "pageType": "mobilefeed",
+            "pageIndex": 0,
+            "isAmplify": false,
+            "partnerTagId": "mobilefeed-infopane-3",
+            "crids": [
+                "IMG_T1BFQy42JTJiT2g0czhCalVUVWFRNDc0QzQ3NA==",
+                "AD_MTc0NDQ3NTc1Nw==",
+                "TL_ZDNiYTE5NGQ1N2QwYzBjMy1kZGE0OGRlOGYyYjU2Y2Y0",
+                "PH_5199728008770747644",
+                "DU_ZGFhYWQ3NWMwNjFiNzUxNy03YmRjODM0YWI0ZjNhZDY4",
+                "AN_OGY1NjQ2NzUwMmU3ZTdjNC01ZjI0YzFiOGIxN2NlNWJh"
+            ],
+            "msft": {
+                "msn_kv": "{\"adScenarioType\":\"RetailAd\"}",
+                "template_id": 0
+            },
+            "id": "extcontentsponcon_mobilefeed_infopane_3",
+            "layout": "InfopaneSingle",
+            "uniqueId": "msnaf61c0690c9742cea6dc",
+            "beaconsJson": "{\"tvb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=dc04e58e-89a3-433e-b246-0c7d55e135cb&bdc=qo&bidId=17&bidderId=4&cmExpId=RSV&impId=1&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3D4b42010cbec24495b07f8726ac9cc5c5%26tids%3D17%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-3&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3\"],\"trb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=dc04e58e-89a3-433e-b246-0c7d55e135cb&bdc=qo&bidId=17&bidderId=4&cmExpId=RSV&impId=1&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_17-1%3F%26RG%3D4b42010cbec24495b07f8726ac9cc5c5%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-3&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3\"],\"tjb\":[],\"beaconStatusUrl\":\"https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=3&p=mobilefeed&l=cs-cz&d=bing&b=android&a=0fb741cc-1db6-4302-b12b-c45fbd2410ec&ii=1&c=10224397536478886161&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-3&ptid=mobilefeed-infopane-3\",\"p\":\"bing\",\"e\":true}",
+            "adFeedbackData": "{\"adProvider\":\"bing\",\"adTitle\":\"Neural DSP Quad Cortex Power Supply\",\"creativeId\":\"U2hvcHBpbmdBZCMxNDA4NDMyOTE3ODYyOTYy\",\"locale\":\"cs-cz\",\"placementLineage\":\"extcontentsponcon_mobilefeed_infopane_3\"}",
+            "e": true
+        },
+        {
+            "auctionId": "c558cc28-f778-4ecd-86b7-4d258b861d8b",
+            "region": "infopane",
+            "index": 7,
+            "providerId": "bing",
+            "subProviderId": "naexchange",
+            "adType": "Auction",
+            "locale": "cs-cz",
+            "moduleTag": "bingsponcon",
+            "visibilityUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=7de8b9da-ad14-4e9e-a6aa-93235a0c2586&bdc=qo&bidId=1&bidderId=4&cmExpId=RSV&impId=2&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3D4e33dc111e5341868611794c1bf3d961%26tids%3D1%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-7&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7"
+            ],
+            "adServedUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=7de8b9da-ad14-4e9e-a6aa-93235a0c2586&bdc=qo&bidId=1&bidderId=4&cmExpId=RSV&impId=2&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_1-1-0%2864-0%5B65-0%5D%29%3F%26RG%3D4e33dc111e5341868611794c1bf3d961%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-7&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7"
+            ],
+            "jsTrackerUrls": [],
+            "beaconStatusUrl": "https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7",
+            "beaconsSupportHttpPOST": false,
+            "creativeIdList": [
+                "187191943130669573"
+            ],
+            "items": [
+                {
+                    "url": "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=7de8b9da-ad14-4e9e-a6aa-93235a0c2586&bdc=qo&bidId=1&bidderId=4&cmExpId=RSV&impId=2&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De89WTk5hNSJ_iGYAuQN9MHJjVUCUxnKYZp33rivtanNw13r9qTj76GDNwItNu5_oOQ7X55rMOP-lFk-qAFuVPWTwp7RGtwjP6OoYgnHrguSvREfrPhvcErY5DqeMfFIG85dq5mkdt9b769VKPty0FmVwyshsS4tDkqthkawSwdP2XQax2gaTPt1Mf3vTpddDuZ_TNSK3CCa21zeTn_zM04GxIM60s%26u%3DaHR0cHMlM2ElMmYlMmZ3d3cua2FmZmVrLmN6JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkc2VhcmNoJTI2dXRtX2NvbnRlbnQlM2RicmFuZCUyNnV0bV90ZXJtJTNkY3olMjZtc2Nsa2lkJTNkZDQ3MWQ0YmNhMjA5MTk1Mjc0Y2ViZDI0ZjNiY2RhNDY%26rlid%3Dd471d4bca209195274cebd24f3bcda46&rtype=targetURL&tagId=mobilefeed-infopane-7&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                    "title": "Velký výběr zrnkové kávy - Najděte své kávové kapsle zde - Cenově dostupné kávové kapsle",
+                    "description": "",
+                    "sourceName": "kaffek.cz",
+                    "clickUrls": [
+                        "https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7"
+                    ],
+                    "adChoicesUrl": "https://account.microsoft.com/privacy/ad-settings",
+                    "adSelectionReason": "{\"advertisingPlatform\":{\"idType\":\"IAB_GVL_ID\",\"id\":1,\"name\":\"Microsoft\"},\"targetingCategory\":{\"geoLocation\":\"NOT_USED\",\"remarketing\":\"NOT_USED\",\"userCharacteristics\":[],\"userInterests\":false,\"context\":false,\"device\":false,\"lookalike\":\"NOT_USED\",\"other\":false},\"ads\":[{\"id\":\"extcontentsponcon_mobilefeed_infopane_7\",\"advertiserDomain\":\"kaffek.cz\",\"advertiserName\":\"kaffek.cz\",\"type\":\"NATIVE\"}]}",
+                    "adSelectionCriteria": "{\"adDomain\":\"kaffek.cz\",\"adSelectionReasons\":null,\"adSelectionReasonStrings\":[],\"advertiserLibraryUrl\":\"https://adlibrary.ads.microsoft.com/advertiser/150504410\",\"advertiserLocationCountry\":\"DK\",\"advertiserName\":\"Kaffekapslen ApS\",\"billedAdvertiserName\":\"Kaffekapslen.dk ApS\",\"verificationStatus\":1}",
+                    "imageUrl": "https://www.bing.com/th?id=OADD2.8177853549034_1DQFP4WPNV61H4MTIK&pid=21.2&c=17&roil=0.0016&roit=0&roir=0.9991&roib=1&w=452&h=237&dynsize=1&qlt=90&dpr=2.00",
+                    "imageWidth": 452,
+                    "imageHeight": 237,
+                    "originalImageWidth": 1200,
+                    "originalImageHeight": 628,
+                    "images": [
+                        {
+                            "url": "https://www.bing.com/th?id=OADD2.8177853549034_1DQFP4WPNV61H4MTIK&pid=21.2&c=17&roil=0.0016&roit=0&roir=0.9991&roib=1&w=452&h=237&dynsize=1&qlt=90&dpr=2.00",
+                            "alt": "Image for Velký výběr zrnkové kávy - Najděte své kávové kapsle zde - Cenově dostupné kávové kapsle",
+                            "ext": {
+                                "originalImageWidth": 1200,
+                                "originalImageHeight": 628
+                            }
+                        }
+                    ],
+                    "createId": "U2VhcmNoQWQjODIzMjYzMTY0NjczMjgjODIzMjcyNjMzNTE2NjQ=",
+                    "fpCreateId": 187191943130669570,
+                    "uniqueId": "msn0f60390d18d947f5987a",
+                    "assets": [
+                        {
+                            "required": 1,
+                            "data": {
+                                "type": 1,
+                                "value": "kaffek.cz"
+                            }
+                        }
+                    ],
+                    "noAdLabel": false,
+                    "clickBeacons": "{\"tcb\":[\"https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7\"]}"
+                }
+            ],
+            "privacyUrl": "https://account.microsoft.com/privacy/ad-settings",
+            "originalRegion": "infopane",
+            "pageType": "mobilefeed",
+            "pageIndex": 0,
+            "isAmplify": false,
+            "partnerTagId": "mobilefeed-infopane-7",
+            "crids": [
+                "IMG_T0FERDIuODE3Nzg1MzU0OTAzNF8xRFFGUDRXUE5WNjFINE1USUs=",
+                "AD_MjAzMDk5ODg5Nw==",
+                "TL_ODhkYWFhODY4YWU2YjFhYy0zYjI0MDdlODkxMDk3YmRi",
+                "PH_2623025346007287114",
+                "DU_NTU3OGNiYzViYjUzZTgyNC1mYWE2MmZjZGRlNzgyNzhj",
+                "AN_ZDA1Mjc1YThjYWI0N2E0MS0xYmFlODNjNzg2MmQ0ZDli"
+            ],
+            "msft": {
+                "template_id": 0
+            },
+            "id": "extcontentsponcon_mobilefeed_infopane_7",
+            "layout": "InfopaneSingle",
+            "uniqueId": "msn0f60390d18d947f5987a",
+            "beaconsJson": "{\"tvb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=7de8b9da-ad14-4e9e-a6aa-93235a0c2586&bdc=qo&bidId=1&bidderId=4&cmExpId=RSV&impId=2&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3D4e33dc111e5341868611794c1bf3d961%26tids%3D1%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-7&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7\"],\"trb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=7de8b9da-ad14-4e9e-a6aa-93235a0c2586&bdc=qo&bidId=1&bidderId=4&cmExpId=RSV&impId=2&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_1-1-0%2864-0%5B65-0%5D%29%3F%26RG%3D4e33dc111e5341868611794c1bf3d961%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-7&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7\"],\"tjb\":[],\"beaconStatusUrl\":\"https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=7&p=mobilefeed&l=cs-cz&d=bing&b=android&a=c558cc28-f778-4ecd-86b7-4d258b861d8b&ii=1&c=187191943130669573&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-7&ptid=mobilefeed-infopane-7\",\"p\":\"bing\",\"e\":true}",
+            "adFeedbackData": "{\"adProvider\":\"bing\",\"adTitle\":\"Velký výběr zrnkové kávy - Najděte své kávové kapsle zde - Cenově dostupné kávové kapsle\",\"creativeId\":\"U2VhcmNoQWQjODIzMjYzMTY0NjczMjgjODIzMjcyNjMzNTE2NjQ=\",\"locale\":\"cs-cz\",\"placementLineage\":\"extcontentsponcon_mobilefeed_infopane_7\"}",
+            "e": true
+        },
+        {
+            "auctionId": "b8e678dd-48b3-4217-9f46-a01d3dfeb36f",
+            "region": "infopane",
+            "index": 10,
+            "providerId": "bing",
+            "subProviderId": "naexchange",
+            "adType": "Auction",
+            "locale": "cs-cz",
+            "moduleTag": "bingsponcon",
+            "visibilityUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=92f92761-4018-4e34-a0df-32aa39a69e6a&bdc=qo&bidId=16&bidderId=4&cmExpId=RSV&impId=3&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3Dfba3ef9437554e438784ece93d247443%26tids%3D16%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-10&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10"
+            ],
+            "adServedUrls": [
+                "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=92f92761-4018-4e34-a0df-32aa39a69e6a&bdc=qo&bidId=16&bidderId=4&cmExpId=RSV&impId=3&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_16-2%3F%26RG%3Dfba3ef9437554e438784ece93d247443%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-10&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                "https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10"
+            ],
+            "jsTrackerUrls": [],
+            "beaconStatusUrl": "https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10",
+            "beaconsSupportHttpPOST": false,
+            "creativeIdList": [
+                "16848989371980098846"
+            ],
+            "items": [
+                {
+                    "url": "https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=92f92761-4018-4e34-a0df-32aa39a69e6a&bdc=qo&bidId=16&bidderId=4&cmExpId=RSV&impId=3&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De8pb-kaI2UcWs1CeGm9sAq6TVUCUxHVMQZY4-nsqdjor8Kzun8rVDz8zpXI3JgssL16u9zBjkpU3PFQ0LRFjv9B-nZSFkrjeFbQdN6TRsdII3qsxyqS5y0NfANTwGx3AWiy5NUijTZ1XQdqVraQuMs9uL0FAw4glzK5SGKNnHj_zI2mzuif7yvj8rJUUjH1qTjbC1Uoa5FhJsCOIPwdr4I15NggGk%26u%3DaHR0cHMlM2ElMmYlMmZ3d3cucmlla2VyLWVzaG9wLmN6JTJmZGFtc2thLWtvdG5pa292YS1vYnV2LXJpZWtlci03MjY4My02Mi1iZXpvdmEtdzUtLTEwMzAzOTY2Lmh0bWwlM2ZnY2xpZCUzZDEzNzE2ZmNlMGQ5ZDExZWJhZDEzMDY1NjVjMjg4NWM5JTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RQRVJfUE1BWF9NSVglMjZ1dG1faWQlM2QxNzYyMDI5NTY4MyUyNm1zY2xraWQlM2QxMzcxNmZjZTBkOWQxMWViYWQxMzA2NTY1YzI4ODVjOSUyNnV0bV90ZXJtJTNkMjMyODYyODE4OTkyNTI2MCUyNnV0bV9jb250ZW50JTNkQm90eSUyNTIwJTI1MkIlMjUyMGJlc3QlMjUyMHNpZ25hbHM%26rlid%3D13716fce0d9d11ebad1306565c2885c9&rtype=targetURL&tagId=mobilefeed-infopane-10&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf",
+                    "title": "Dámská Kotníková Obuv RIEKER 72683-62 Béžová W5",
+                    "description": "",
+                    "sourceName": "Rieker-eshop.cz",
+                    "clickUrls": [
+                        "https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10"
+                    ],
+                    "adChoicesUrl": "https://account.microsoft.com/privacy/ad-settings",
+                    "adSelectionReason": "{\"advertisingPlatform\":{\"idType\":\"IAB_GVL_ID\",\"id\":1,\"name\":\"Microsoft\"},\"targetingCategory\":{\"geoLocation\":\"NOT_USED\",\"remarketing\":\"REMARKETING_WEBSITE_VISIT\",\"userCharacteristics\":[\"AGE_GROUP\",\"GENDER\"],\"userInterests\":false,\"context\":false,\"device\":false,\"lookalike\":\"NOT_USED\",\"other\":false},\"ads\":[{\"id\":\"extcontentsponcon_mobilefeed_infopane_10\",\"advertiserDomain\":\"www.rieker-eshop.cz\",\"advertiserName\":\"\",\"type\":\"NATIVE\"}]}",
+                    "adSelectionCriteria": "{\"adDomain\":\"www.rieker-eshop.cz\",\"adSelectionReasons\":[5,4,3],\"adSelectionReasonStrings\":[\"Předchozí vyhledávání a navštívené stránky\",\"Pohlaví zvolené pro účet Microsoft a historii vyhledávání\",\"Datum narození sdílené v účtu Microsoft a historii vyhledávání\"],\"advertiserLibraryUrl\":\"https://adlibrary.ads.microsoft.com/advertiser/151083826\",\"advertiserLocationCountry\":\"CZ\",\"advertiserName\":\"W&R obuv, spol. s r.o.\",\"billedAdvertiserName\":\"W&R obuv, spol. s r.o.\",\"verificationStatus\":1}",
+                    "adScenarioType": "RetailAd",
+                    "imageUrl": "https://www.bing.com/th?id=OPEC.ZTP%2fcdK4IcFL7Q474C474&o=5&pid=21.1&dynsize=1&w=452&h=237&qlt=90&dpr=2.00",
+                    "imageWidth": 452,
+                    "imageHeight": 237,
+                    "originalImageWidth": 474,
+                    "originalImageHeight": 586,
+                    "images": [
+                        {
+                            "url": "https://www.bing.com/th?id=OPEC.ZTP%2fcdK4IcFL7Q474C474&o=5&pid=21.1&dynsize=1&w=452&h=237&qlt=90&dpr=2.00",
+                            "alt": "Image for Dámská Kotníková Obuv RIEKER 72683-62 Béžová W5",
+                            "ext": {
+                                "originalImageWidth": 474,
+                                "originalImageHeight": 586,
+                                "layoutColor": "E8E6E2"
+                            }
+                        }
+                    ],
+                    "createId": "U2hvcHBpbmdBZCMxNDA4NDM1Mjc2Nzk5NDIz",
+                    "fpCreateId": 16848989371980100000,
+                    "uniqueId": "msn859f5fbdbdf743338352",
+                    "assets": [
+                        {
+                            "required": 1,
+                            "data": {
+                                "type": 1,
+                                "value": "Rieker-eshop.cz"
+                            }
+                        },
+                        {
+                            "data": {
+                                "type": 6,
+                                "value": "3 299,00 Kč"
+                            }
+                        },
+                        {
+                            "data": {
+                                "type": 7,
+                                "value": "2 459,00 Kč"
+                            }
+                        }
+                    ],
+                    "noAdLabel": false,
+                    "clickBeacons": "{\"tcb\":[\"https://srtb.msn.com:443/notify/clicked?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10\"]}"
+                }
+            ],
+            "privacyUrl": "https://account.microsoft.com/privacy/ad-settings",
+            "originalRegion": "infopane",
+            "pageType": "mobilefeed",
+            "pageIndex": 0,
+            "isAmplify": false,
+            "partnerTagId": "mobilefeed-infopane-10",
+            "crids": [
+                "IMG_T1BFQy5aVFAlMmZjZEs0SWNGTDdRNDc0QzQ3NA==",
+                "AD_MzA2OTcyNjQ4MQ==",
+                "TL_N2Q4ZjkwNWEyMzU0NjIxZi1mNDNjMDQyNWJiNzdjNDhm",
+                "PH_14127071050179609430",
+                "DU_NWEwOTFhY2U2ZWQ5ODZkYS1jMTc2MTkxM2IwMGE0Njk0",
+                "AN_NDY4ZTA4ODIwMzhlZjQ1Ni1lNjhhNzdiNjg3ZTIwZWQy"
+            ],
+            "msft": {
+                "msn_kv": "{\"adScenarioType\":\"RetailAd\"}",
+                "template_id": 0
+            },
+            "id": "extcontentsponcon_mobilefeed_infopane_10",
+            "layout": "InfopaneSingle",
+            "uniqueId": "msn859f5fbdbdf743338352",
+            "beaconsJson": "{\"tvb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=92f92761-4018-4e34-a0df-32aa39a69e6a&bdc=qo&bidId=16&bidderId=4&cmExpId=RSV&impId=3&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3Ftype%3Dmv%26reqver%3D1.0%26rg%3Dfba3ef9437554e438784ece93d247443%26tids%3D16%26med%3D10&rtype=mvFeedbackURL&tagId=mobilefeed-infopane-10&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/viewed?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10\"],\"trb\":[\"https://www.bing.com/api/v1/mediation/tracking?adUnit=1732768568&auId=92f92761-4018-4e34-a0df-32aa39a69e6a&bdc=qo&bidId=16&bidderId=4&cmExpId=RSV&impId=3&impTy=1&ldc=qopczr&mkt=cs-cz&oAdUnit=1732768568&pId=1&publisherId=17160724&rId=17501efe-ac72-4f86-92e6-6cf78ea7234b&region=emea&rlink=https%3A%2F%2Fwww.bing.com%2Faes%2Fc.gif%3FDI%3D0%26DIS%3DSB_16-2%3F%26RG%3Dfba3ef9437554e438784ece93d247443%26SNR%3D1%26GV%3D2%26med%3D10&rtype=miFeedbackURL&tagId=mobilefeed-infopane-10&trafficGroup=zfa_angvir&trafficSubGroup=erfreir&uberGroup=hore_1c&uberSubGroup=zhygv_nqf\",\"https://srtb.msn.com:443/notify/served?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10\"],\"tjb\":[],\"beaconStatusUrl\":\"https://srtb.msn.com:443/notify/beaconstatus?rid=699851b3fbfe47aa9a8209067ae4970e&r=infopane&i=10&p=mobilefeed&l=cs-cz&d=bing&b=android&a=b8e678dd-48b3-4217-9f46-a01d3dfeb36f&ii=1&c=16848989371980098846&bid=50e644ca-0f68-4f2d-8a1e-76a1e53c2080&tid=mobilefeed-infopane-10&ptid=mobilefeed-infopane-10\",\"p\":\"bing\",\"e\":true}",
+            "adFeedbackData": "{\"adProvider\":\"bing\",\"adTitle\":\"Dámská Kotníková Obuv RIEKER 72683-62 Béžová W5\",\"creativeId\":\"U2hvcHBpbmdBZCMxNDA4NDM1Mjc2Nzk5NDIz\",\"locale\":\"cs-cz\",\"placementLineage\":\"extcontentsponcon_mobilefeed_infopane_10\"}",
+            "e": true
+        }
+    ],
+    "metaData": {
+        "optout": {
+            "msaOptOut": false,
+            "browserOptOut": false
+        },
+        "taboola": {},
+        "pageViewId": "699851b3fbfe47aa9a8209067ae4970e",
+        "requestLevelBeaconUrls": []
+    }
+}

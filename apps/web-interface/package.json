@@ -1,0 +1,25 @@
+{
+  "name": "web-interface",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@types/jmuxer": "^2.0.7",
+    "vite": "^8.0.1"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "chartjs-chart-matrix": "^3.0.0",
+    "chartjs-plugin-datalabels": "^2.2.0",
+    "jmuxer": "^2.1.0",
+    "strip-ansi": "^7.2.0",
+    "zod": "^4.3.6"
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "files": [],
+    "references": [
+        {"path": "./libs/types"},
+        {"path": "./libs/utils"},
+        {"path": "./apps/adscrape"},
+        {"path": "./apps/contentscrape"},
+        {"path": "./apps/classification"},
+        {"path": "./apps/stimulidelivery"},
+        {"path": "./apps/web-interface"},
+        {"path": "./apps/database"},
+        {"path": "./apps/backend-server"}
+    ]
+}

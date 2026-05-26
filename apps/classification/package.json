@@ -1,0 +1,20 @@
+{
+  "name": "classification",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": "./dist/main.js"
+  },
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@database/main": "^1.0.0",
+    "@huggingface/transformers": "^3.8.1",
+    "openai": "^6.27.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js"
+  }
+}

@@ -1,0 +1,105 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch AdScrape Debug",
+            "preLaunchTask": "npm-build",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/apps/adscrape/dist/main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Visualisation Debug",
+            "preLaunchTask": "npm-build",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/apps/visualisation/dist/main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch ContentScrape Debug",
+            "preLaunchTask": "npm-build",
+            "args": ["3"],
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/apps/contentscrape/dist/main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch BackendServer Debug",
+            "preLaunchTask": "npm-build",
+            "args": ["3"],
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/apps/backend-server/dist/main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Classification Debug",
+            "preLaunchTask": "npm-build",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/apps/classification/dist/main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        {
+            "sourceMaps": true,
+            "smartStep": true,
+            "console": "integratedTerminal",
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Stimuli Delivery Debug",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}\\StimuliDelivery\\out\\main.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        }
+    ]
+}

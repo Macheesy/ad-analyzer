@@ -1,0 +1,22 @@
+{
+  "name": "adscrape",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": "./dist/main.js",
+    "./deviceManager": "./dist/DeviceManager.js"
+  },
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@database/main": "^1.0.0",
+    "iconv-lite": "^0.7.2",
+    "ungarble": "^1.0.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js",
+    "migrate": "node dist/migrateOldJsons.js"
+  }
+}

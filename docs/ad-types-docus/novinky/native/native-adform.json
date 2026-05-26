@@ -1,0 +1,46 @@
+{"native":
+{
+    "ver": "1.1",
+    "assets": [
+        {
+            "id": 11,
+            "required": 0,
+            "title": {
+                "text": "Kronplatz pro náročné"
+            }
+        },
+        {
+            "id": 12,
+            "required": 0,
+            "data": {
+                "value": "Dovolená pro náročné: Jižní Tyrolsko v dokonalé rovnováze luxusu a přírody."
+            }
+        },
+        {
+            "id": 2,
+            "required": 0,
+            "img": {
+                "url": "https://s2.adform.net/Banners/Elements/Files/2224077/19360988.jpg?bv=1",
+                "w": 1200,
+                "h": 1200
+            }
+        },
+        {
+            "id": 1,
+            "required": 0,
+            "img": {
+                "url": "https://s2.adform.net/Banners/Elements/Files/2224077/19747710.jpg?bv=1",
+                "w": 1200,
+                "h": 1200
+            }
+        }
+    ],
+    "link": {
+        "url": "https://track.adform.net/c/?bn=87184255;rtbdata=g6I6xqnpsrfAeofRvrGiXMEjqPPY6t8om0ZPUjwTkjZukdBvvwj81wNfQX7rUTelyhXBJrSyMRGtTYCexrSULeMrYY-l_JIf8qUU-EYtgmo2A63vCeQXAk9wkag6rYZ_CUpxrc607SSQy_gJtFWZcc8OZtZz687c9sUcxFghdTHT0P4ZZsNceWH6PJwmwi9FqcTEa0uSa3iLhhSkC4I_tFU34Hxz4xG4YB-rErWXH9Ki-2mpX_6WbVov92XteFMMxsRWRmraSQfxzVdYwj1utRp_-CfbjY6u_jfk9Z-egY-WPn98ro_-bLSZF8t9J4Wtlxk1wmS5MZzhKIxsKoTkj0QtGAokwUiER0RnFWOG7X_xRdEONYgT-Nix1-scDYipMjuor_clAHzhXxrUhyi2Fc62SprmIxYmsanDUk9Pgf1nJaOEebrbAfOHCk9KwbNLWq9PYdcy7fNgOuXyQ_9lOR9vDI56kjvl3keZNYfklTCRUs9L7NZK4oqV0eheSebsD5fSKNJGz6u_L4XNuvSYIjO51JUWSmQPDEiz49bqC5igLXSyPYneKcavEZSHxU9WnIhQgoZCgBL_f9VgA-HvIaEu09s-rs89aunSb7NGLJsq7m5VIlbhJ_YcS5KA_NFLnYD_gBOeHd7aoS-GROEZ-0oUHcuWp3L9_bsmVOd6Lu6XafxFPrbQ7zFQeNhmE1zIhodLDBAHrpxPfsmPDZI6vFwdESsfJepDQeEimShqzcc1;rtbwp=-z9FBO8vEZhSjV11Fy1FzqzboUFQG3yp0;adfrnd=404328027;crefurl=https%3a%2f%2fwww.novinky.cz%2f;adxcmd=jESC2xjkmBY1;adxvars=gxGhdtZkTXB42u1ywTJ-2ojrat3ixwYPlX6TCAL7LuvX5ZhUF3aC5JG4dWAZeGGw2AUv8o-9mr_ASJWyqRkho9uJD5dasv5F33fQGcTcj8Gs41FNpc1VsqyLF1Wrgyjoa0Q1KIGkK8V82oeN0e3d47VMbIZM8LciJT_eq8wCYwCJX7r78wl8NtgtcY7AR9sqOE5Bz91pNzl3lNJlmd3dgAO8_7rsP1jj0;pui=1-ZFGie_DSNnDHnW_WTFSSl-lqoVezQA5WXJnmPfTgSlQF3HW2VdXo9U9KyOuApvfV64jeyNXrqbY1C-ZH1thfuxyx4SaaWfA7z_uuw_WOM1"
+    },
+    "imptrackers": [
+        "https://track.adform.net/serving/event/?bn=87184255&event=179&rtbdata=g6I6xqnpsrfAeofRvrGiXMEjqPPY6t8om0ZPUjwTkjZukdBvvwj81wNfQX7rUTelyhXBJrSyMRGtTYCexrSULeMrYY-l_JIf8qUU-EYtgmo2A63vCeQXAk9wkag6rYZ_CUpxrc607SSQy_gJtFWZcc8OZtZz687c9sUcxFghdTHT0P4ZZsNceWH6PJwmwi9FqcTEa0uSa3iLhhSkC4I_tFU34Hxz4xG4YB-rErWXH9Ki-2mpX_6WbVov92XteFMMxsRWRmraSQfxzVdYwj1utRp_-CfbjY6u_jfk9Z-egY-WPn98ro_-bLSZF8t9J4Wtlxk1wmS5MZzhKIxsKoTkj0QtGAokwUiER0RnFWOG7X_xRdEONYgT-Nix1-scDYipMjuor_clAHzhXxrUhyi2Fc62SprmIxYmsanDUk9Pgf1nJaOEebrbAfOHCk9KwbNLWq9PYdcy7fNgOuXyQ_9lOR9vDI56kjvl3keZNYfklTCRUs9L7NZK4oqV0eheSebsD5fSKNJGz6u_L4XNuvSYIjO51JUWSmQPDEiz49bqC5igLXSyPYneKcavEZSHxU9WnIhQgoZCgBL_f9VgA-HvIaEu09s-rs89aunSb7NGLJsq7m5VIlbhJ_YcS5KA_NFLnYD_gBOeHd7aoS-GROEZ-0oUHcuWp3L9_bsmVOd6Lu6XafxFPrbQ7zFQeNhmE1zIhodLDBAHrpxPfsmPDZI6vFwdESsfJepDQeEimShqzcc1&adxcmd=jESC2xjkmBY1;adxvars=gxGhdtZkTXB42u1ywTJ-2ojrat3ixwYPlX6TCAL7LuvX5ZhUF3aC5JG4dWAZeGGw2AUv8o-9mr_ASJWyqRkho9uJD5dasv5F33fQGcTcj8Gs41FNpc1VsqyLF1Wrgyjoa0Q1KIGkK8V82oeN0e3d47VMbIZM8LciJT_eq8wCYwCJX7r78wl8NtgtcY7AR9sqOE5Bz91pNzl3lNJlmd3dgAO8_7rsP1jj0;pui=1-ZFGie_DSNnDHnW_WTFSSl-lqoVezQA5WXJnmPfTgSlQF3HW2VdXo9U9KyOuApvfV64jeyNXrqbY1C-ZH1thfuxyx4SaaWfA7z_uuw_WOM1",
+        "https://track.adform.net/adfserve/?CC=1&rotseqno=1;1x1inv=1;srctype=3;bn=87184255;rtbwp=-z9FBO8vEZhSjV11Fy1FzqzboUFQG3yp0;rtbdata=g6I6xqnpsrfAeofRvrGiXMEjqPPY6t8om0ZPUjwTkjZukdBvvwj81wNfQX7rUTelyhXBJrSyMRGtTYCexrSULeMrYY-l_JIf8qUU-EYtgmo2A63vCeQXAk9wkag6rYZ_CUpxrc607SSQy_gJtFWZcc8OZtZz687c9sUcxFghdTHT0P4ZZsNceWH6PJwmwi9FqcTEa0uSa3iLhhSkC4I_tFU34Hxz4xG4YB-rErWXH9Ki-2mpX_6WbVov92XteFMMxsRWRmraSQfxzVdYwj1utRp_-CfbjY6u_jfk9Z-egY-WPn98ro_-bLSZF8t9J4Wtlxk1wmS5MZzhKIxsKoTkj0QtGAokwUiER0RnFWOG7X_xRdEONYgT-Nix1-scDYipMjuor_clAHzhXxrUhyi2Fc62SprmIxYmsanDUk9Pgf1nJaOEebrbAfOHCk9KwbNLWq9PYdcy7fNgOuXyQ_9lOR9vDI56kjvl3keZNYfklTCRUs9L7NZK4oqV0eheSebsD5fSKNJGz6u_L4XNuvSYIjO51JUWSmQPDEiz49bqC5igLXSyPYneKcavEZSHxU9WnIhQgoZCgBL_f9VgA-HvIaEu09s-rs89aunSb7NGLJsq7m5VIlbhJ_YcS5KA_NFLnYD_gBOeHd7aoS-GROEZ-0oUHcuWp3L9_bsmVOd6Lu6XafxFPrbQ7zFQeNhmE1zIhodLDBAHrpxPfsmPDZI6vFwdESsfJepDQeEimShqzcc1;ord=404328027;adxcmd=jESC2xjkmBY1;adxvars=gxGhdtZkTXB42u1ywTJ-2ojrat3ixwYPlX6TCAL7LuvX5ZhUF3aC5JG4dWAZeGGw2AUv8o-9mr_ASJWyqRkho9uJD5dasv5F33fQGcTcj8Gs41FNpc1VsqyLF1Wrgyjoa0Q1KIGkK8V82oeN0e3d47VMbIZM8LciJT_eq8wCYwCJX7r78wl8NtgtcY7AR9sqOE5Bz91pNzl3lNJlmd3dgAO8_7rsP1jj0;pui=1-ZFGie_DSNnDHnW_WTFSSl-lqoVezQA5WXJnmPfTgSlQF3HW2VdXo9U9KyOuApvfV64jeyNXrqbY1C-ZH1thfuxyx4SaaWfA7z_uuw_WOM1&crefurl=https%3a%2f%2fwww.novinky.cz%2f"
+    ]
+}
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfigbase.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "references": [
+    {"path": "../../libs/utils"},
+    {"path": "../../libs/types"},
+    {"path": "../database"}
+  ]
+}

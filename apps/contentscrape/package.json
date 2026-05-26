@@ -1,0 +1,19 @@
+{
+  "name": "contentscrape",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": "./dist/main.js"
+  },
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@database/main": "^1.0.0",
+    "node-html-markdown": "^2.0.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js"
+  }
+}

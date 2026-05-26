@@ -1,0 +1,17 @@
+
+/**
+ * 
+type AppName = `AdScrape` | `ContentScrape` | `Classification` | `Database` | `BackendServer` | `FrontendServer`; 
+
+export class AppError extends Error {
+
+app: AppName;
+name: string;
+
+
+constructor(msg: string, options: {app: AppName, name: string, cause?: any}) {
+    super(msg, { cause: options.cause});
+    
+}
+}
+*/

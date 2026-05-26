@@ -1,0 +1,21 @@
+{
+  "name": "@database/main",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": "./dist/main.js"
+  },
+  "main": "./dist/main.js",
+  "types": "./dist/main.d.ts",
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.8.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js"
+  }
+}

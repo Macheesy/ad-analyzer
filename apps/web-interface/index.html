@@ -1,0 +1,381 @@
+
+ <!-- Author: Matěj Pěta
+ * Brief: The HTML base document for the web interface used to control other application modules
+ -->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="./src/libs/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web-interface</title>
+</head>
+
+<body>
+
+
+
+  <header>
+
+    </div>
+    <nav id="nav">
+      <ul>
+        <li><a class="active" id="scanSectionButton">Advertisement Discovery</a></li>
+        <li><a id="processingSectionButton">Advertisement Processing</a></li>
+        <li><a id="graphSectionButton">Visualisation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="min-height: 600px;">
+    <div class="maindiv">
+      <div id="dashboard" style="display: flex; justify-content: space-between;">
+
+
+        <div id="statusCheck"
+          style="position: relative; display: flex;  height: 30px; margin-bottom: 20px; gap: 10px; ">
+          <div id="websocketStatusCheck"
+            style="background-color: rgba(68, 68, 68, 0.61); padding: 2px; border-radius: 5px;">
+            Backend disconnected
+          </div>
+          <div id="devicesStatusCheck"
+            style="background-color: rgba(68, 68, 68, 0.61); padding: 2px; border-radius: 5px;">
+            No devices connected
+          </div>
+          <div id="scrcpyStatusCheck"
+            style="background-color: rgba(68, 68, 68, 0.61); padding: 2px; border-radius: 5px;">
+            Mirroring server offline
+          </div>
+          <div id="tunnelStatusCheck"
+            style="background-color: rgba(68, 68, 68, 0.61); padding: 2px; border-radius: 5px;">
+            Tunnel disconnected
+          </div>
+
+        </div>
+
+        <div id="taskQueue" style="width: 30%;background-color: gray;height: 30px;">
+          >
+        </div>
+
+      </div>
+      <section id="scanSection" class="section" style="display: flex; align-items: center; flex-direction: column;">
+
+
+
+
+        <div style="display: flex;width: 100%; height: 60%; gap: 20px;">
+
+
+          <div style="width: 400px; height: 60%;">
+            <div style="flex-direction: column; display: flex; align-items: center;">
+              <div style="height: 100px; display: flex; align-items: center;flex-direction: column;">
+                <button class="button" id="startScrcpyServerButton">
+                  Enable screen mirroring server
+                </button>
+                <div>
+                  <button disabled class="button" id="connectNetTunnelButton">
+                    Connect
+                  </button>
+                  <button disabled class="button" id="disconnectNetTunnelButton">
+                    Disconnect
+                  </button>
+                </div>
+              </div>
+              <div style="max-width: 100%; height: 800px; width: 360px; background-color: rgb(23, 0, 39);">
+                <video id="player" autoplay muted
+                  style="object-fit: contain;max-width: 100%; max-height: 100%;"></video>
+              </div>
+            </div>
+          </div>
+
+
+          <div style="flex: 1; height: 60%;">
+            <div style="flex-direction: column; display: flex; align-items: center;">
+              <div style="height: 100px; display: flex; align-items: center;">
+                <button disabled class="button" id="scanButton">
+                  Run scan
+                </button>
+              </div>
+              <div class="consoleish" id="logOutputScan"></div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+
+      <section id="processingSection" class="section" style="display: none;flex-direction: column;">
+        <div style="display: flex;flex-direction: row; width: 100%;">
+
+          <div style="display: flex; width: 55%;gap: 20px;">
+            
+            <div
+            style="width: 100%;display: flex; align-items: start; justify-content: space-between; flex-direction: column;">
+            
+            <div>
+              <form id="processForm">
+                
+                <div id="processTable">
+                  <table>
+                    <thead style="position: sticky; top: 0;">
+                      
+                      <tr>
+                        <th><input class="tableCheckBox" type="checkbox" id="ids"></th>
+                        <th>ID</th>
+                        <th>Device</th>
+                        <th>Time</th>
+                        <th>Date</th>
+                        <th>Discoverered</th>
+                        <th>Scraped</th>
+                        <th>Classified</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody id="scansTable">
+                      
+                    </tbody>
+                  </table>
+                </div>
+                
+                
+                <div style="display: flex; justify-content: space-between; margin-top: 10px; gap: 10px;width: 100%;">
+                  <div style="width: 45%; display: flex; flex-direction: column;align-items: start; gap: 5px;">
+                    <div style="display: flex;">
+                      <label for="contentscrapeTimeoutInput">Timeout: </label>
+                      <input style="margin-bottom: 0px;" class="select" type="number" name="contentscrapeTimeout" value="15000" id="contentscrapeTimeoutInput">
+                    </div>
+                    
+                    <div>
+                      <label for="contentscrapeVerboseCheckbox">Verbose</label>
+                      <input checked type="checkbox" name="contentscrapeVerbose" id="contentscrapeVerboseCheckbox">
+                    </div>
+                    <div style="display: flex;">
+                      
+                      <label for="contentscrapeWorkerCount">Additional workers: </label>
+                      <input value="3" style="width: 60px;" class="select" type="number" name="contentscrapeWorkerCount" id="contentscrapeWorkerCount">
+                    </div>
+                    <input id="massScrapeButton" disabled type="submit" MassAction="scrape" class="button"
+                    value="Scrape Content" />
+                  </div>
+                  <div style="width: 45%; display: flex; flex-direction: column;align-items: start; gap: 5px;">
+                    <div style="display: flex;">
+                      <label for="classifierSelect">Classifier(s): </label>
+                      <select style="margin-bottom: 0px;" class="select" name="classifiers" id="classifierSelect">
+                        <option selected value="zs">mDeBERTa-v3 (Zero-shot)</option>
+                        <option value="gpt">GPT 4.1 mini (LLM, API key required)</option>
+                        <option value="both">Both</option>
+                      </select>
+                    </div>
+                    <div style="display: flex;">
+                      <label for="classifierVerboseCheckbox">Verbose</label>
+                      <input checked type="checkbox" name="classifyVerbose" id="classifierVerboseCheckbox">
+                      
+                    </div>
+                    <input id="massClassifyButton" disabled type="submit" MassAction="classify" class="button"
+                    value="Classify" />
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        
+        <div style="flex-direction: column;display: flex; width: 45%;align-items: center;">
+          <div class="consoleish" id="logOutputProcess"></div>
+        </div>
+      </div>
+      <div style="width: 100%;">
+        <div id="scanDashboard" style="margin-top: 15px;">
+          <div id="stagesSelect" style="display: flex;margin: 10px;">    
+          </div>
+            
+          <div id="categoriesSelect" style="display: flex; justify-content: center; flex-wrap: wrap;margin: 10px;">
+          </div>
+          <div id="websiteSelect" style="display: flex;margin: 10px;">
+              
+            </div>
+        </div>
+        <div id="adGridDiv" style="display: grid;grid-template-columns: repeat(3, 1fr); gap: 20px;padding: 20px ;background-color: rgba(47, 48, 58, 0.281)">
+          
+        </div>
+      </div>
+      </section>
+      
+      <section id="graphSection" class="section"
+      style="display: none; flex-direction: column; gap: 20px; justify-content: start; align-items: center;">
+      
+      <form id="graphForm" style="width: 100%;">
+        <div id="formsDiv"
+          style="display: flex; height: max-content;width: 100%;flex-direction: row; gap: 30px; justify-content: space-between;">
+          <div id="leftForm" style="display: flex;">
+
+            <label for="graphLeftDeviceSelect">Device: </label>
+            <select class="select" name="DeviceLeft" id="graphLeftDeviceSelect">
+              <option value="all" selected>All</option>
+            </select>
+
+            <label for="graphLeftDateFromInput"> Date from: </label>
+            <input class="select" type="date" value="2026-03-04" name="DateFromLeft" id="graphLeftDateFromInput">
+
+            <label for="graphLeftDateToInput"> Date to: </label>
+            <input class="select" type="date" value="2026-05-01" name="DateToLeft" id="graphLeftDateToInput">
+
+
+
+          </div>
+          <div id="centerForm" style="display: flex; flex-direction: column; align-items: center;">
+            <button id="graphButton" type="submit" class="button">Regenerate Graphs</button>
+          </div>
+          <div id="rightForm">
+
+            <label for="graphRightDeviceSelect">Device: </label>
+            <select class="select" name="DeviceRight" id="graphRightDeviceSelect">
+              <option value="all" selected>All</option>
+            </select>
+
+            <label for="graphRightDateFromInput"> Date from: </label>
+            <input class="select" type="date" value="2026-03-04" name="DateFromRight" id="graphRightDateFromInput">
+
+            <label for="graphRightDateToInput"> Date to: </label>
+            <input class="select" type="date" value="2026-05-01" name="DateToRight" id="graphRightDateToInput">
+
+          </div>
+        </div>
+      </form>
+
+      <div id="graphDiv"
+        style="display: flex; flex-direction: row; width: 100%;justify-content: space-between; gap: 20px;">
+
+        <div id="leftGraphs"
+          style="width: 48%;  height: 100%; display: flex; flex-direction: column;">
+
+
+          <div
+            style="display: flex;width: 100%;align-items: center;justify-content: start;gap: 10px;flex-direction: column; height: 100%;">
+            <canvas id="freqChartLeft" class="chart"></canvas>
+            <canvas id="heatChartLeft" class="chart"></canvas>
+          </div>
+
+        </div>
+
+
+
+        <div id="rightGraphs"
+          style="width: 48%; align-items: center; display: flex; flex-direction: column;">
+          <div
+            style="display: flex;width: 100%;align-items: center;justify-content: center;gap: 10px;flex-direction: column;">
+            <canvas id="freqChartRight" class="chart"></canvas>
+            <canvas id="heatChartRight" class="chart"></canvas>
+          </div>
+
+        </div>
+      </div>
+
+      <div id="statDiv"
+        style="display: flex; flex-direction: column; align-items: start; justify-content: center; width: 100%;">
+        <div style="display: flex;align-items: start; justify-content: space-between; gap:20px; width: 100%;">
+          <div id="statDivLeft" style="width: 25%;">
+            <table id="statMetricsTable">
+              <tr>
+                <th>Statistic</th>
+                <th>Value</th>
+              </tr>
+              <tr>
+                <td>Total amount of ads</td>
+                <td id="totalAdsCellLeft"></td>
+              </tr>
+            </table>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Count</th>
+                  <th>Probability</th>
+                </tr>
+              </thead>
+              <tbody id="statProbabilitiesTableLeft">
+
+              </tbody>
+            </table>
+          </div>
+          <div id="statDivCenter" style="width: 35%;background-color: purple;">
+            <table id="statMetricsTable">
+              <tr>
+                <th>Statistic</th>
+                <th>Value</th>
+              </tr>
+              <tr>
+                <td>Top-5 overlap</td>
+                <td id="top5OverlapCell"></td>
+              </tr>
+              <tr>
+                <td>JS-Divergence</td>
+                <td id="jsDivergenceCell"></td>
+              </tr>
+            </table>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Absolute Change</th>
+                  <th>Relative Change</th>
+                </tr>
+              </thead>
+              <tbody id="statProbabilitiesTableCenter">
+
+              </tbody>
+            </table>
+          </div>
+          <div id="statDivRight" style="width: 25%">
+            <table id="statMetricsTable">
+              <tr>
+                <th>Statistic</th>
+                <th>Value</th>
+              </tr>
+              <tr>
+                <td>Total amount of ads</td>
+                <td id="totalAdsCellRight"></td>
+              </tr>
+            </table>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Count</th>
+                  <th>Probability</th>
+                </tr>
+              </thead>
+              <tbody id="statProbabilitiesTableRight">
+
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    </div>
+    </div>
+  </main>
+
+
+
+  <!-- <div id="app"></div> -->
+  <footer>
+    Parts of template were designed by HTML5 UP, licensed under&nbsp;
+    <a href="http://creativecommons.org/licenses/by/3.0/"> CC BY 3.0</a>
+  </footer>
+
+  <script type="module" src="./src/sections/websockets.ts"></script>
+  <script type="module" src="./src/sections/main.ts"></script>
+  <script type="module" src="./src/sections/scan/main.ts"></script>
+  <script type="module" src="./src/sections/scan/mirroring.ts"></script>
+  <script type="module" src="./src/sections/processing/main.ts"></script>
+  <script type="module" src="./src/sections/graph/main.ts"></script>
+</body>
+
+</html>

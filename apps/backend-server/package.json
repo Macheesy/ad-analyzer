@@ -1,0 +1,26 @@
+{
+  "name": "backend-server",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "@database/main": "^1.0.0",
+    "adscrape": "^1.0.0",
+    "classification": "^1.0.0",
+    "contentscrape": "^1.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "ws": "^8.20.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/ws": "^8.18.1"
+  }
+}

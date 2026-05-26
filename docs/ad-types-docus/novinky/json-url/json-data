@@ -1,0 +1,18 @@
+{
+    "ads": [
+        {
+            "adType": "ADVERT",
+            "clickUrl": "https://i.imedia.cz/v2/click?spotId=4108941&d=AK5IUAXMW7RNE7TJ43HWPQDQJXEGRCK9ISAJ5W3TS3XW55WQB78ZW7FB8EFHZJE5URGZVSNQDE94IB6UW759PV9ZGBBSZ4AJTVAW8D7KTIG4VAZBSFPKRXNS9QEEYWR5MCJQ2TI23UQD7I4QA54NMK9FD89XU9G97W8J8ITGGZBVACY4JRDBI2G3C929FTBGDIJR7KZEHTX2N52YX7K4B73BKZ65NYFVRGDYUBBBZQT3BUKQGXWPP8JHR779CDGM2NDKDQD3F2STFV466DUV76NAN42UYFX8NWVKMYECDK4TKQ29AXVIGNXGRIUGZZY3XP2J5R22CQGSA22SVX9VBY6T26SJPGSYZU23YKMMV9AVQZDEM7CKNQ66WVCUQFJ3FNGQ8RYPW4RGAWXSKN5FHZIWD6G73F5MIQUM3N383DQ5W8S5ST9C6P3NV3MKBAAMWCEPJ9T23DZGWCBXSH45FTK92466W9IQJNBH3CDEZFC95GIPKX8PISF5MDCWYXBGCDU6EU6W2QKJ5RJC2TGKE8FXX695RUR59Q4GUS2EQYJN2C2V&destination=https%3A//www.frankuv-dvur.cz/",
+            "adImageUrl": "https://d24-a.sdn.cz/d_24/c_img_p8_B/nPVpfd5QLLBPLz5CQ0FyYNAI/98fb/5d8412834d924c54ffbc337b2e314913.jpeg",
+            "shortHeadline": "Hotel Frankův Dvůr - oáza klidu a pohody. Využijte naše last minute a víkendové pobyty.",
+            "longHeadline": "Hotel Frankův Dvůr - oáza klidu a pohody.",
+            "description": "Last minute pobytové balíčky! Rodinný hotel Frankův Dvůr - sauna, bazén, wellnes.",
+            "gamble": false,
+            "externalImpress": [
+                "",
+                ""
+            ],
+            "adTag": "Reklama"
+        }
+    ]
+}

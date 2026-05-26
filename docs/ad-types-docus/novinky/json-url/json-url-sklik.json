@@ -1,0 +1,24 @@
+{
+    "ads": [
+        {
+            "adType": "COMBINED",
+            "targetingType": "contextual",
+            "adUrl": "https://megbrand.cz/cs/blog/post/jak-se-za-3-mesice-zbavit-uzkosti-nespavosti-nebo-nizkeho-libida",
+            "viewableImpressionUrl": "https://c.seznam.cz/track?requestId=1f10c289-cd04-69e4-9a47-8f75dc141227&impressionId=21&adImpressionId=4988488223937380415&d=1LCIvEhfUdG3tUzwXZlCRCbSaq7ANceHcoORvc5DJCV1PClL9caKGm1Rqf4ZaL8zTg&name=viewableImpression",
+            "clickUrl": "https://c.seznam.cz/click?adurl=https://megbrand.cz/cs/blog/post/jak-se-za-3-mesice-zbavit-uzkosti-nespavosti-nebo-nizkeho-libida%3Futm_source%3Dseznam%26utm_medium%3Dcpc%26utm_campaign%3Dreklamn%25c3%25ad%2Bs%25c3%25ad%25c5%25a5%2B-%2B%25c3%25bazkost%26utm_content%3DJak%2Bse%2Bzbavit%2B%25c3%25bazkosti%26utm_id%3D7670319&c=V5AZFXHDT76WY6QDSCHMMM34Y8ESW586KSU3R7R6YJ4R9B3GT45FAX7RIDXSY4VQDW5YBVPUGIINDIZXN8TGG899BVKYDBS4SWMD48JZCZDGYK5QUSDCXKJW4PWBNJPKENQPQRYPU4UIHD69DRW634HRW8FTQIE89BYSY58VVYGEJK6FZTE82ZR7Q7WUIZGNXYIXEHQVSKAVSCHAXUAWT3URFUBD7DRTQVVFRPHHXQQVN9K78HIH9IW57QXDARC6KVKHJJRDBC9BJCVTG4I4XFAU5CFIVRDQN6XU44EQN7XCGU3YSHIPVGZWTYZCXIIMWAMYYZPEAS58PV65ERS47HHMHF926UIQCQTVCF7EQDTJZS2PAYFXJS2SGB84G7QRT568Z5TJZXM52TWZK2QKH4TWKJNSP5HQR7BYJF535R55ZM4FTED79QS5R6JHZFDSJM4C97IPFRR3K",
+            "visibleUrl": "megbrand.cz",
+            "faviconUrl": "https://fimg-resp.seznam.cz/thumbnail/v1.0/favicon16x16/https%3A%2F%2Fmegbrand.cz%2F",
+            "adImageUrl": "https://d49-a.sdn.cz/d_49/c_img_p8_A/nPVpfd5QLLEA4WVr4FwAvIE/0c7e.webp",
+            "adSquareImageUrl": "https://d49-a.sdn.cz/d_49/c_img_p8_A/nPVpfd5QLLDhCZlrnFwAvH0/d7c7.webp",
+            "adLogoUrl": "https://d49-a.sdn.cz/d_49/c_img_ob_A/kBj94XhVw2ZnP9JDvuHuq/0076.jpeg",
+            "adSquareLogoUrl": "https://d49-a.sdn.cz/d_49/c_img_ob_A/kBj94XhVwDkOB2BAkDvuHuN/317d.jpeg",
+            "shortHeadline": "Jak se zbavit Ãºzkosti",
+            "longHeadline": "Jak se za 3 mÄ›sÃ­ce zbavit ÃºzkostÃ­, nespavosti nebo nÃ­zkÃ©ho libida? ÄŒtÄ›te ÄlÃ¡nek.",
+            "description": "Jak se za 3 mÄ›sÃ­ce zbavit ÃºzkostÃ­, nespavosti nebo nÃ­zkÃ©ho libida? ÄŒtÄ›te ÄlÃ¡nek.",
+            "companyName": "M.E.G. Brand",
+            "eventTrackers": {
+                "impress": []
+            }
+        }
+    ]
+}

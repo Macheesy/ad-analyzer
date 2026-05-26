@@ -1,0 +1,2 @@
+The advertisements on novinky are all delivered via "xhr" responses, featuring varied ways in which the advertisement creative itself is delivered
+examples are included in the xhrExamples.json file, and examples of individual creatives can be inspecte in their respective folders.

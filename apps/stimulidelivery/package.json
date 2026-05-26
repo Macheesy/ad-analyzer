@@ -1,0 +1,17 @@
+{
+  "name": "stimulidelivery",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@bakalarka/types": "^1.0.0",
+    "@bakalarka/utils": "^1.0.0",
+    "play-sound": "^1.1.6"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main"
+  },
+  "devDependencies": {
+    "@types/play-sound": "^1.1.2"
+  }
+}

@@ -1,0 +1,1 @@
+The MSN advertisements usually consist of a single "premium" google Ad slot, sent by the v3 response, and the rest are the AppNexus/Microsoft feed Ads, sent in the auction.json respones.
